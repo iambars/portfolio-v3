@@ -22,16 +22,27 @@ const PortfolioContent = () => {
     {
       id: 2,
       name: 'Filmpire',
-      link: 'https://filmpire-bars.vercel.app/',
+      link: 'https://filmpire-iambars.vercel.app/',
       image: {
         light: '/images/filmpire_light.png',
         dark: '/images/filmpire_dark.png',
       },
       description: 'A movie discovery app powered by the TMDB API.',
     },
+    {
+      id: 3,
+      name: 'WorkPulse',
+      link: 'https://workpulse-iambars.vercel.app/',
+      image: {
+        light: '/images/workpulse_light.png',
+        dark: '/images/workpulse_dark.png',
+      },
+      description:
+        'A workfore management system designed to help organizations track employee attendance, and manage shifts.',
+    },
   ];
   return (
-    <div className="mx-8 my-16 flex flex-col justify-center gap-8 md:my-20 md:grid md:grid-cols-2 md:gap-10 lg:mx-10 lg:mt-24 lg:gap-12 xl:mx-40">
+    <div className="mx-8 my-16 flex flex-col justify-center gap-8 md:my-20 md:grid md:grid-cols-3 md:gap-10 lg:mx-10 lg:mt-24 lg:gap-12 xl:mx-40">
       {items.map((item) => (
         <Link
           key={item.id}
@@ -57,7 +68,7 @@ const PortfolioContent = () => {
               {item.name} <span className="text-xs opacity-50">↗</span>
             </h4>
 
-            <p className="text-secondary line-clamp-1 h-16 text-sm transition-all group-hover:line-clamp-4">
+            <p className="text-secondary h-20 text-xs transition-all group-hover:line-clamp-5">
               {item.description}
             </p>
           </div>
